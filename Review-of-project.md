@@ -65,7 +65,7 @@ feature 중 나이(age)는 p-value가 0.149로 0.05보다 조금 높아 탈락�
 모든 프로세스가 검증되어야 하고 분석비용은 높아지는 단점이 있습니다.
 
 
-5) 딥러닝
+5) Deep Learning
 
 Deep Learning(Neural Network + Softmax)를 활용하면 결과에 확률론적인 의미부여가 가능해집니다. 확실하게 Classification의 정확도를 높일 수 있습니다.
 하지만, 서비스에서 쓰기에 복잡한 모델이 되고 해석이 어려워 집니다.
